@@ -23,6 +23,6 @@ Working on the code of this car as its going to be like a whole autonomous rover
 
 Working on the code yet but I think it will be done today.
 
-
-
+#DEC16@2
+![V2 of My Own Car 4](V2OFMYOWNCAR4.png)
 CODE DONE!! TODAY , NOW I WILL BE ON PHYSICAL CAR DIRECT !!!!!
